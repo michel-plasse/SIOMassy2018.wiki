@@ -10,9 +10,10 @@
 1. Dans le repertoire tomcat \ conf
    1. Modifier le fichier "tomcat-users.xml"
    1. Y ajouter un role et un user pour pouvoir administrer tomcat :
-   Ex : <role rolename="tomcat"/>
-        <role rolename="manager-gui"/>
-        <user username="tomcat" password="tomcat" roles="tomcat, manager-gui"/>
+   Ex : 
+   `<role rolename="tomcat"/>`
+   `<role rolename="manager-gui"/>`
+   `<user username="tomcat" password="tomcat" roles="tomcat, manager-gui"/>`
 1.  Dans une fenêtre DOS
    1. Aller via l'explorateur Windows dans le repertoire bin de tomcat
    1. Taper dans la barre d'adresse cmd (invite de commande)
