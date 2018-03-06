@@ -1,8 +1,8 @@
 # Cas d'utilisation de Agriotes
 
 ```
-@startuml
-left to right direction
+ @startuml
+left to right direction 
 
 Utilisateur <|-- Candidat
 Candidat <|-- Stagiaire
@@ -39,4 +39,11 @@ Formateur --> (Saisir les notes des stagiaires)
 Formateur --> (Gérer ses évaluations)
 
 
+ Admin --> (produire feuilles d'emargement pour un evenement :\n cours, reunion d'informationn, examens)
+ Admin --> ( saisir les presences ou les absences)
+ 
+ 
+
+ 
+ 
 @enduml
