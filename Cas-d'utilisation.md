@@ -34,8 +34,5 @@ Formateur --> (Lister ses sessions)
 Formateur --> (Acceder à son espace perso)
 
 @enduml
-
-a
-b
 ```
 
