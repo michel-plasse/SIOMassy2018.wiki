@@ -41,9 +41,6 @@ Formateur --> (Gérer ses évaluations)
 
 Admin --> (Produire feuilles d'émargement pour un événement :\n cours, réunion d'information, examens)
 Admin --> (Saisir les présences ou les absences)
- 
- 
-
- 
+Admin --> (Inscrire une utilisateur)
  
 @enduml
