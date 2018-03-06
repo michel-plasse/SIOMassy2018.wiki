@@ -25,6 +25,7 @@ Candidat --> (Acceder à son espace perso)
 
 Stagiaire --> (Consulter Notes)
 Stagiaire --> (Voir ses évaluations en cours et à venir)
+Stagiaire --> (Créer une equipe)
 
 Admin --> (Traiter les candidature)
 Admin --> (Ajouter Formation)
