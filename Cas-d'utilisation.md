@@ -38,8 +38,8 @@ Formateur --> (Lister ses sessions de formation)
 Formateur --> (Saisir les notes des stagiaires)
 Formateur --> (Gérer ses évaluations)
 
-Admin --> (produire feuilles d'émargement pour un évènement :\n cours, réunion d'information, examens)
-Admin --> (saisir les présences ou les absences)
+Admin --> (Produire feuilles d'émargement pour un événement :\n cours, réunion d'information, examens)
+Admin --> (Saisir les présences ou les absences)
  
  
 
