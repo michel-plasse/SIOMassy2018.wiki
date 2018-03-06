@@ -4,7 +4,7 @@
 @startuml
 left to right direction 
 
-Utilisateur <|-- Candidat
+Visiteur <|-- Candidat
 Candidat <|-- Stagiaire
 Membre <|-- Stagiaire
 Membre <|-- Formateur
@@ -15,10 +15,10 @@ Membre   --> (Changer son mot de passe)
 Membre --> (Voir et modifier ses informations personnelles)
 
 
-Utilisateur --> (Lister les formations)
-Utilisateur --> (S'inscrire)
-Utilisateur --> (Contacter)
-Utilisateur --> (Lister les formateurs)
+Visiteur --> (Lister les formations)
+Visiteur --> (S'inscrire)
+Visiteur --> (Contacter)
+Visiteur --> (Lister les formateurs)
 
 Candidat --> (Postuler)
 Candidat --> (Consulter ses candidatures)
