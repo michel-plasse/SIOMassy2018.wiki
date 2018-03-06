@@ -1,20 +1,18 @@
 # Cas d'utilisation de Agriotes
 
-1. Candidature
-```
+<pre>
 @startuml
-CandidatInscrit --> ("Je viens")
-CandidatInscrit --> ("Je ne viens pas")
+'left to right direction
+Utilisateur <|-- Candidat
 
-("Je viens") --> (Test+Entretien)
-("Je viens") --> (Absent Tests)
-(Absent Tests) --> (BDDAbsenceTests)
+Utilisateur --> (Lister les prochaines sessions)
+  note top of (Lister les prochaines sessions)
+    Bénéfice : renseigner sans avoir besoin d'appeler,
+et inciter à candidater
+  end note
 
-(Test+Entretien) --> (OKTest)
-(Test+Entretien) --> (KOTest)
-
-(OKTest) --> (mail Confirmation inscription)
-(KOTest) --> (mail ListeAttenteinscription)
+Utilisateur --> (S'inscrire)
+Candidat --> (Se connecter)
+Candidat --> (Postuler)
 @enduml
-```
-
+</pre>
