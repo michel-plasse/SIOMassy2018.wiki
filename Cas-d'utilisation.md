@@ -18,6 +18,7 @@ Membre --> (Voir et modifier ses informations personnelles)
 Utilisateur --> (Lister les formations)
 Utilisateur --> (naviguer sur le site)
 Utilisateur --> (S'inscrire)
+Utilisateur --> (Contacter)
 Utilisateur --> (Lister les formateurs)
 
 Candidat --> (Postuler)
