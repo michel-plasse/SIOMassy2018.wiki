@@ -3,7 +3,7 @@
 <pre>
 @startuml
 'left to right direction
-Utilisateur <|-- Candidat
+Utilisateur &lt;|-- Candidat
 
 Utilisateur --> (Lister les prochaines sessions)
   note top of (Lister les prochaines sessions)
