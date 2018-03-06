@@ -21,10 +21,8 @@ Visiteur --> (Contacter)
 Visiteur --> (Lister les formateurs)
 
 Candidat --> (Postuler)
-Candidat --> (Consulter ses candidatures)
 Candidat --> (Acceder à son espace perso)
 
-Stagiaire --> (Consulte les sessions de formations)
 Stagiaire --> (Consulter Notes)
 Stagiaire --> (Voir ses évaluations en cours et à venir)
 
@@ -37,6 +35,7 @@ Formateur --> (Lister ses sessions de formation)
 (Lister ses sessions de formation) <.. (lister stagiaire par sessions): << extends >>
 Formateur --> (Saisir les notes des stagiaires)
 Formateur --> (Gérer ses évaluations)
+Formateur --> (Créer projet multi-equipe)
 
 Admin --> (Produire feuilles d'émargement pour un événement :\n cours, réunion d'information, examens)
 Admin --> (Saisir les présences ou les absences)
