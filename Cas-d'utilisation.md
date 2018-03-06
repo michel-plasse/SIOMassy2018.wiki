@@ -13,16 +13,15 @@ Membre <|-- Admin
 Utilisateur --> (Lister les formations)
 Utilisateur --> (naviguer sur le site)
 Utilisateur --> (S'inscrire)
+Utilisateur --> (Lister les formateurs)
 
 Candidat --> (Postuler)
-(Postuler) --> (Répondre au test d'entrée)
-Candidat --> (Consulter ses candidature)
+Candidat --> (Consulter ses candidatures)
 Candidat --> (Acceder à son espace perso)
-(Acceder à son espace perso) --> (Consulter Notes)
 
-Stagiaire --> (lister formateur)
 Stagiaire --> (Consulte les sessions de formations)
 Stagiaire --> (Acceder à son espace perso)
+Stagiaire --> (Consulter Notes)
 
 Admin --> (Traiter les candidature)
 Admin --> (Ajouter Formation)
@@ -30,7 +29,7 @@ Admin --> (Ajouter session de Formation)
 Admin --> (Gérer formateur)
 
 Formateur --> (Lister ses sessions)
-(Lister ses sessions) --> (lister stagiaire par sessions)
+(Lister ses sessions) <.. (lister stagiaire par sessions): << extends >>
 Formateur --> (Acceder à son espace perso)
 
 @enduml
