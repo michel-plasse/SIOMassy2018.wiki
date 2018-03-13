@@ -6,6 +6,6 @@ En tant qu'administration, je peux gérer les contacts si bien que je sais à to
 1. Je peux l'inviter à une réunion d'information
 1. Je peux choisir la date de la réunion parmi celles à venir
 1. Je peux voir les événement survenus
-1. je peux marquer comme traité un contact
-1. je peux répondre a un contact via l'application
-1. je peux mettre un commentaire sur l'événement
+1. Je peux marquer comme traité un contact
+1. Je peux répondre a un contact via l'application
+1. Je peux mettre un commentaire sur l'événement
