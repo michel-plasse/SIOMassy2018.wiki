@@ -1,5 +1,3 @@
-# Inscription
-
 1. Je dois saisir obligatoirement: nom, prénom, téléphone, adresse e-mail, confirmation adresse e-mail.
 1. La confirmation de l'e-mail doit être égale à l'e-mail préalablement saisi.
 1. L'adresse e-mail doit être valide.
