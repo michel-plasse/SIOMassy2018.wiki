@@ -2,7 +2,7 @@ L'objectif est d'avoir des données pour les tests fonctionnels et unitaires, o�
 appellera la procédure pour réinitialiser la base.
 
 La procédure peut dépendre d'un paramètre de type date, qui permet de faire évoluer les données
-temporelles. Les données doivent être parlantes (pas de titi, toto, etc.).
+temporelles. Les données doivent être parlantes (pas de titi, toto, etc.). Il faut spécifier explicitement les identifiants, sans utiliser les auto_increment : ainsi, nous savons exactement comment relier les données.
 Il nous faut :
 1. 2 formations
 1. Au moins 2 sessions par formation => 4. Une ouverte à candidature, et une en cours dans une
