@@ -3,6 +3,6 @@
 	
 - l'administration:
 	1. Je peut gérer les contact
-		a. Je peut lister tout les contact
-		b. je peut lister les contact non traiter
-		c. Je peut répondre a un contact (journée d'information ou rappeler / repondre)
+		1. Je peut lister tout les contact
+		2. je peut lister les contact non traiter
+		3. Je peut répondre a un contact (journée d'information ou rappeler / repondre)
