@@ -10,33 +10,32 @@ Membre <|-- Stagiaire
 Membre <|-- Formateur
 Membre <|-- Admin
 Membre --> (Voir les trombinoscopes)
-Membre --> (Acceder à son espace perso)
+Membre --> (Accéder à son espace personnel)
 Membre   --> (Changer son mot de passe)
 Membre --> (Voir et modifier ses informations personnelles)
 
 
-Visiteur --> (Lister les formations)
+Visiteur --> (Lister les sessions ouvertes à candidature)
 Visiteur --> (S'inscrire)
 Visiteur --> (Contacter)
 Visiteur --> (Lister les formateurs)
 
 Candidat --> (Postuler)
-Candidat --> (Acceder à son espace perso)
+Candidat --> (Accéder à son espace personnel)
 
-Stagiaire --> (Consulter Notes)
+Stagiaire --> (Consulter ses notes)
 Stagiaire --> (Voir ses évaluations en cours et à venir)
-Stagiaire --> (Créer une equipe)
+Stagiaire --> (Créer une équipe)
 
-Admin --> (Traiter les candidature)
-Admin --> (Ajouter Formation)
-Admin --> (Ajouter session de Formation)
-Admin --> (Gérer formateur)
+Admin --> (Traiter les candidatures)
+Admin --> (Ajouter une formation)
+Admin --> (Ajouter une session de formation)
+Admin --> (Gérer les formateurs)
 
 Formateur --> (Lister ses sessions de formation)
-(Lister ses sessions de formation) <.. (lister stagiaire par sessions): << extends >>
 Formateur --> (Saisir les notes des stagiaires)
 Formateur --> (Gérer ses évaluations)
-Formateur --> (Créer projet multi-equipe)
+Formateur --> (Créer projet multi-équipes)
 
 Admin --> (Produire feuilles d'émargement pour un événement :\n cours, réunion d'information, examens)
 Admin --> (Saisir les présences ou les absences)
