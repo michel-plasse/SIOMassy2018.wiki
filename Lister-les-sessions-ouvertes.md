@@ -1,3 +1,4 @@
+<pre>
 @startuml
 participant Navigateur
 participant Vue
@@ -10,3 +11,4 @@ Controleur -> Vue: sessions.jsp
 Vue -> Navigateur: tableau des sessions
 
 @enduml
+</pre>
