@@ -19,7 +19,8 @@ Récupérer aussi des photos du domaine public et des cvs à mettre sur notre se
 
 Remarque : écrire
 <pre>
-CREATE DEFINER=`root`@`localhost` PROCEDURE `agriotes2018_reset`()
+DELIMITER $$
+CREATE PROCEDURE agriotes2018_reset()
 BEGIN
    SET FOREIGN_KEY_CHECKS=0;
       TRUNCATE TABLE candidature;
@@ -271,6 +272,6 @@ BEGIN
     (2, 1),
     (2, 2),
     (22, 2);
-END
+END$$
 </pre>
 parce que ça va plus vite
