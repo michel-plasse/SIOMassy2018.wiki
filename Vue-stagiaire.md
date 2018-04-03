@@ -1,3 +1,6 @@
+Un stagiaire est une personne (ou membre) qui a une candidature d'état "inscrit" dans une session de formation.
+La vue comprend les informations de la personne + le id_session voire plus...
+
 <pre>
 CREATE OR REPLACE VIEW stagiaire AS
 	SELECT p.*, sf.*
