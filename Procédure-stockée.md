@@ -20,6 +20,7 @@ Récupérer aussi des photos du domaine public et des cvs à mettre sur notre se
 Remarque : écrire
 <pre>
 DELIMITER $$
+
 DROP PROCEDURE IF EXISTS agriotes2018_reset $$
 CREATE PROCEDURE agriotes2018_reset(date_effet DATETIME)
 BEGIN
@@ -49,7 +50,7 @@ BEGIN
     (1,"Callahan","Quincy","metus@odioa.net","0960458869","Ap #649-4330 Suscipit Avenue","70651","Casablanca","gravida"),
     (2,"Haley","Avye","vestibulum.Mauris@ornarefacilisiseget.com","0845694707","Ap #822-9800 Erat Rd.","48943","Greater Sudbury","ante"),
     (3,"Sawyer","Venus","ligula@Nuncquis.com","0510602483","679-5855 Sem Avenue","35957","Acosse","faucibus"),
-    (4,"Stevenson","Eaton","augue@afeugiat.com","0546971033","5431 Mauris Road","12159","Kisi","pede,"),
+    (4,"Stevenson","Eaton","augue@afeugiat.com","0546971033","5431 Mauris Road","12159","Kisi","pede"),
     (5,"Silva","Price","vitae.risus@mollis.edu","0248369680","P.O. Box 897, 3249 Curabitur St.","11206","Moradabad","risus"),
     (6,"Head","Briar","Integer.vulputate.risus@egetmetuseu.com","0387396561","Ap #937-519 Nunc Street","91300","Pınarbaşı","ultricies"),
     (7,"Peck","Tyler","Cum@ligulaeu.com","0383484403","Ap #475-7358 Quis Rd.","68543","Reno","Sed"),
@@ -85,56 +86,39 @@ BEGIN
     (4, 2, date_effet + INTERVAL 6 MONTH, date_effet + INTERVAL 2 YEAR, true); -- ouverte a candidature
     
     INSERT INTO etat_candidature(id_etat_candidature, libelle) VALUES
-    (1, 'Accepter'),
-    (2, 'Accepter'),
-    (3, 'Accepter'),
-    (4, 'Accepter'),
-    (5, 'Accepter'),
-    (6, 'Accepter'),
-    (7, 'Accepter'),
-    (8, 'Accepter'),
-    (9, 'Accepter'),
-    (10, 'Accepter'),
-    (11, 'Accepter'),
-    (12, 'Refuser'),
-    (13, 'Accepter'),
-    (14, 'Accepter'),
-    (15, 'Accepter'),
-    (16, 'Accepter'),
-    (17, 'Refuser'),
-    (18, 'Accepter'),
-    (19, 'Accepter'),
-    (20, 'Accepter'),
-    (21, 'En Attente'),
-    (22, 'Refuser'),
-    (23, 'Accepter'),
-    (24, 'En Attente');
+    (1, 'non traitée'),
+    (2, 'refusé'),
+    (3, 'reçu'),
+    (4, 'liste d\'attente'),
+    (5, 'accepté'),
+    (6, 'inscrit'),
+    (7, 'desisté');
     
     INSERT INTO candidature(id_personne, id_session_formation, id_etat_candidature) VALUES
-    (1, 1, 1),
-    (2, 1, 2),
-    (3, 1, 3),
-    (4, 1, 4),
-    (5, 1, 5),
+    (1, 1, 6),
+    (2, 1, 6),
+    (3, 1, 6),
+    (4, 1, 6),
+    (5, 1, 6),
     (6, 2, 6),
-    (7, 2, 7),
-    (8, 2, 8),
-    (9, 2, 9),
-    (10, 2, 10),
-    (11, 2, 11),
-    (12, 2, 12),
-    (13, 3, 13),
-    (14, 3, 14),
-    (15, 3, 15),
-    (16, 3, 16),
-    (17, 3, 17),
-    (18, 4, 18),
-    (19, 4, 19),
-    (20, 4, 20),
-    (21, 4, 21),
-    (22, 4, 22),
-    (1, 2, 23),
-    (2, 4, 24);
+    (7, 2, 6),
+    (8, 2, 6),
+    (9, 2, 6),
+    (10, 2, 6),
+    (11, 2, 6),
+    (12, 2, 3),
+    (13, 3, 6),
+    (14, 3, 6),
+    (15, 3, 6),
+    (16, 3, 6),
+    (17, 3, 3),
+    (18, 4, 6),
+    (19, 4, 6),
+    (20, 4, 6),
+    (21, 4, 4),
+    (22, 4, 3),
+    (1, 2, 6),
+    (2, 4, 1);
     
     INSERT INTO formateur(id_formateur) VALUES
     (23),
