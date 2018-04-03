@@ -1,3 +1,4 @@
+<pre>
 @startuml
 [*] --> 1_non_traitée
 1_non_traitée --> 2_refusée
@@ -13,3 +14,4 @@
 6_inscrit --> [*]
 7_désisté --> [*]
 @enduml
+<pre>
