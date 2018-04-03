@@ -15,6 +15,11 @@ Visiteur --> (Contacter)
 Visiteur --> (S'inscrire)
 Visiteur --> (Lister les formateurs)
 
+/*
+Visiteur --> (Répondre aux 3 avis)
+Visiteur --> (Consulter les avis)
+*/
+
 Candidat --> (Postuler)
 Candidat --> (Accéder à son espace personnel)
 
