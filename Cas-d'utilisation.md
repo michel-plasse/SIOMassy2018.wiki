@@ -14,11 +14,8 @@ Visiteur --> (Lister les sessions ouvertes à candidature)
 Visiteur --> (Contacter)
 Visiteur --> (S'inscrire)
 Visiteur --> (Lister les formateurs)
-
-/*
-Visiteur --> (Répondre aux 3 avis)
+Visiteur --> (Donner son avis)
 Visiteur --> (Consulter les avis)
-*/
 
 Candidat --> (Postuler)
 Candidat --> (Accéder à son espace personnel)
@@ -48,6 +45,4 @@ Formateur --> (Voir son planning)
 Formateur --> (Saisir les notes des stagiaires)
 Formateur --> (Gérer ses évaluations)
 Formateur --> (Créer projet multi-équipes)
-
- 
 @enduml
