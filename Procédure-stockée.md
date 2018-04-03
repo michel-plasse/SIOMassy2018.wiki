@@ -20,6 +20,7 @@ Récupérer aussi des photos du domaine public et des cvs à mettre sur notre se
 Remarque : écrire
 <pre>
 DELIMITER $$
+DROP PROCEDURE IF EXISTS agriotes2018_reset $$
 CREATE PROCEDURE agriotes2018_reset(date_effet DATETIME)
 BEGIN
    IF date_effet IS NULL THEN
