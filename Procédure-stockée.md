@@ -20,8 +20,12 @@ Récupérer aussi des photos du domaine public et des cvs à mettre sur notre se
 Remarque : écrire
 <pre>
 DELIMITER $$
-CREATE PROCEDURE agriotes2018_reset()
+CREATE PROCEDURE agriotes2018_reset(date_effet DATETIME)
 BEGIN
+   IF date_effet IS NULL THEN
+      SET date_effet = now();
+   END IF;
+
    SET FOREIGN_KEY_CHECKS=0;
       TRUNCATE TABLE candidature;
       TRUNCATE TABLE echange;
@@ -39,7 +43,6 @@ BEGIN
       TRUNCATE TABLE seance;
       TRUNCATE TABLE session_formation;
    SET FOREIGN_KEY_CHECKS=1;
-    
     
     INSERT INTO personne(id_personne, nom, prenom, mail, tel, adresse, code_postal, ville, mot_de_passe) VALUES
     (1,"Callahan","Quincy","metus@odioa.net","0960458869","Ap #649-4330 Suscipit Avenue","70651","Casablanca","gravida"),
@@ -75,10 +78,10 @@ BEGIN
     (2, "SIO SISR", "BTS SIO option réseaux");
     
     INSERT INTO session_formation(id_session_formation, id_formation, date_debut, date_fin, est_ouverte) VALUES
-    (1, 1, '2016-10-11 8:30:00', '2017-03-22 16:00:00', false), -- passé
-    (2, 1, '2017-09-03 09:00:00', '2018-05-29 14:00:00' , false), -- en cours
-    (3, 2, '2018-02-11 8:30:00', '2018-12-20 18:00:00', false), -- en cours
-    (4, 2, '2018-09-03 10:30:00','2019-06-11 18:00:00', true); -- ouverte a candidature
+    (1, 1, date_effet - INTERVAL 2 YEAR, date_effet - INTERVAL 1 YEAR, false), -- passé
+    (2, 1, date_effet - INTERVAL 8 MONTH, date_effet + INTERVAL 6 MONTH, false), -- en cours
+    (3, 2, date_effet - INTERVAL 2 MONTH, date_effet + INTERVAL 1 YEAR, false), -- en cours
+    (4, 2, date_effet + INTERVAL 6 MONTH, date_effet + INTERVAL 2 YEAR, true); -- ouverte a candidature
     
     INSERT INTO etat_candidature(id_etat_candidature, libelle) VALUES
     (1, 'Accepter'),
@@ -142,26 +145,26 @@ BEGIN
     (2, 'Réseau');
     
     INSERT INTO seance(id_seance, id_session_formation, id_formateur, id_module, jour, creneau) VALUES
-    (1, 1, 23, 1, '2016-11-11 10:00:00', 1),
-    (2, 2, 23, 1, '2016-11-11 10:00:00', 2),
-    (3, 3, 24, 2, '2016-11-11 10:00:00', 4),
-    (4, 1, 23, 1, '2016-11-11 10:00:00', 2),
-    (5, 2, 23, 1, '2016-11-11 10:00:00', 3),
-    (6, 3, 24, 2, '2016-11-11 10:00:00', 1),
-    (7, 1, 23, 1, '2017-01-10 10:00:00', 2),
-    (8, 1, 24, 2, '2017-01-11 14:00:00', 4),
-    (9, 2, 24, 2, now(), 2),
-    (10, 3, 24, 2, '2018-07-11 14:00:00', 4),
-    (11, 3, 23, 1, now(), 2),
-    (12, 3, 23, 1, '2018-07-12 09:30:00', 1);
+    (1, 1, 23, 1, date_effet - INTERVAL 2 YEAR + INTERVAL 4 MONTH, 1),
+    (2, 2, 23, 1, date_effet - INTERVAL 2 YEAR + INTERVAL 4 MONTH, 2),
+    (3, 3, 24, 2, date_effet - INTERVAL 2 YEAR + INTERVAL 4 MONTH, 4),
+    (4, 1, 23, 1, date_effet - INTERVAL 2 YEAR + INTERVAL 4 MONTH, 2),
+    (5, 2, 23, 1, date_effet - INTERVAL 2 YEAR + INTERVAL 4 MONTH, 3),
+    (6, 3, 24, 2, date_effet - INTERVAL 2 YEAR + INTERVAL 4 MONTH, 1),
+    (7, 1, 23, 1, date_effet - INTERVAL 1 YEAR, 2),
+    (8, 1, 24, 2, date_effet - INTERVAL 1 YEAR, 4),
+    (9, 2, 24, 2, date_effet, 2),
+    (10, 3, 24, 2, date_effet + INTERVAL 3 MONTH, 4),
+    (11, 3, 23, 1, date_effet, 2),
+    (12, 3, 23, 1, date_effet + INTERVAL 3 MONTH + INTERVAL 1 DAY, 1);
     
     INSERT INTO evaluation(id_evaluation, id_module, id_formateur, date_debut, nb_minutes, titre) VALUES
-    (1, 1, 23, '2017-01-10 10:00:00', 120, 'Evaluation final de mathématique'),
-    (2, 2, 24, '2017-01-11 14:00:00', 240, 'Evaluation mise en place d\'un serveur LAMP'),
-    (3, 2, 24, now(), 60, 'Evaluation réseau 2'),
-    (4, 2, 24, '2018-07-11 14:00:00', 60, 'Evaluation réseau 3'),
-    (5, 1, 23, now(), 60, 'Math 2'),
-    (6, 1, 23, '2018-07-12 09:30:00', 120, 'Math 3');
+    (1, 1, 23, date_effet - INTERVAL 1 YEAR - INTERVAL 4 MONTH, 120, 'Evaluation final de mathématique'),
+    (2, 2, 24, date_effet - INTERVAL 1 YEAR - INTERVAL 4 MONTH, 240, 'Evaluation mise en place d\'un serveur LAMP'),
+    (3, 2, 24, date_effet, 60, 'Evaluation réseau 2'),
+    (4, 2, 24, date_effet + INTERVAL 4 MONTH, 60, 'Evaluation réseau 3'),
+    (5, 1, 23, date_effet, 60, 'Math 2'),
+    (6, 1, 23, date_effet + INTERVAL 4 MONTH, 120, 'Math 3');
     
     INSERT INTO note(id_personne, id_session_formation, id_evaluation, note) VALUES
     (1, 1, 1, 14),
@@ -252,26 +255,27 @@ BEGIN
     (2, 24, 1, 'Calcule de matrice');
     
     INSERT INTO echange(id_echange, id_personne, instant, texte) VALUES
-    (1, 2, '2016-8-01 18:46:00', 'Demande d\'information concernant la formation'),
-    (2, 2, '2016-10-11 8:30:00', 'Demande d\'inscription'),
-    (3, 2, '2016-10-11 16:22:00', 'Confirmation de l\'invitation a la journée d\information'),
-    (4, 22, '2016-10-12 16:22:00', 'Contact 1'),
-    (5, 22, '2016-10-14 16:22:00', 'Contact 2'),
-    (6, 22, '2016-10-16 16:22:00', 'Contact 3'),
-    (7, 22, '2016-11-01 16:22:00', 'Contact 4'),
-    (8, 22, '2016-11-10 16:22:00', 'Contact 5'),
-    (9, 2, '2018-09-03 10:30:00', 'Demande d\'information'),
-    (10, 2, '2018-09-03 10:30:00', 'Demande d\'annulation d\'inscription');
+    (1, 2, date_effet - INTERVAL 2 YEAR + INTERVAL 5 MONTH, 'Demande d\'information concernant la formation'),
+    (2, 2, date_effet - INTERVAL 2 YEAR + INTERVAL 7 MONTH, 'Demande d\'inscription'),
+    (3, 2, date_effet - INTERVAL 2 YEAR + INTERVAL 7 MONTH, 'Confirmation de l\'invitation a la journée d\information'),
+    (4, 22, date_effet - INTERVAL 2 YEAR + INTERVAL 7 MONTH + INTERVAL 1 DAY, 'Contact 1'),
+    (5, 22, date_effet - INTERVAL 2 YEAR + INTERVAL 7 MONTH + INTERVAL 3 DAY, 'Contact 2'),
+    (6, 22, date_effet - INTERVAL 2 YEAR + INTERVAL 7 MONTH + INTERVAL 5 DAY, 'Contact 3'),
+    (7, 22, date_effet - INTERVAL 2 YEAR + INTERVAL 8 MONTH, 'Contact 4'),
+    (8, 22, date_effet - INTERVAL 2 YEAR + INTERVAL 8 MONTH + INTERVAL 1 DAY, 'Contact 5'),
+    (9, 2, date_effet - INTERVAL 2 DAY, 'Demande d\'information'),
+    (10, 2, date_effet, 'Demande d\'annulation d\'inscription');
     
     INSERT INTO evenement(id_evenement, nom, date_effet) VALUES
-    (1, 'Remise des Diplome', '2017-03-22 15:00:00'),
-    (2, 'Réunion d\'inscription', '2018-03-26 10:30:00');
+    (1, 'Remise des Diplome', date_effet - INTERVAL 1 YEAR),
+    (2, 'Réunion d\'inscription', date_effet - INTERVAL 1 MONTH);
     
     INSERT INTO invitation(id_personne, id_evenement) VALUES
     (1, 1),
     (2, 1),
     (2, 2),
     (22, 2);
+
 END$$
 </pre>
 parce que ça va plus vite
