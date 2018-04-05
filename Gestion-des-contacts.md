@@ -13,7 +13,7 @@ En tant qu'administration, je peux gérer les contacts si bien que je sais à to
 1. Je peux répondre a un contact via l'application, ce qui ajoute le message dans les évènements du contact
 1. Je peux mettre un commentaire sur l'événement
 
-## Gestion d'un contact
+## Gestion d'un contact (prioritaire)
 En tant qu'administration, je peux afficher l'historique d'un contact, si bien que j'ai une vue unifiée de tout ce qui s'est passé avec lui (y compris la messagerie) :
 1. La page affiche les coordonnées du contact
 1. Elle affiche la liste des évènements (appel, mail reçu ou envoyé, réunion d'information).
