@@ -1,5 +1,5 @@
 # Cas d'utilisation de Agriotes
-
+![Schéma des cas d'utilisation](https://github.com/michel-plasse/SIOMassy2018/blob/master/doc/cas-utilisation.png)
 ```
 @startuml
 left to right direction 
