@@ -1,4 +1,24 @@
 # Cas d'utilisation de Agriotes
+1. Julie => Créer une évaluation
+1. Julie  => Inscription
+1. Soumana => Historique des échanges avec les contacts
+1. Soumana => Gestion des évènements (réunion d'information, examen ...)
+1. Mohamed => Evaluations du stagiaire et du formateur
+1. Mohamed => Entrer les notes
+1. Yohan => Publication de documents par le formateur
+1. Yohan => 
+1. Anthony => Lister les sessions ouvertes
+1. Anthony => Saisir la feuille de présence
+1. Dylan => Gestion des candidatures (changer leur état)
+1. Dylan => Lister les sessions ouvertes
+1. Sébastien => Inscription
+1. Sébastien => Mise à jour de son profil (upload de sa photo)
+1. Ronan => Donner un avis
+1. Ronan => Lister les avis
+1. Jean-Yves => Trombinoscope
+1. Jean-Yves => ?
+
+
 ![Schéma des cas d'utilisation](https://github.com/michel-plasse/SIOMassy2018/blob/master/doc/cas-utilisation.png)
 ```
 @startuml
