@@ -8,6 +8,7 @@ _En tant que membre, je peux donner mon avis sur l'application, si bien qu'elle 
 1. La date et l'heure de l'avis sont positionnés automatiquement par l'application à l'instant où je le donne (ou le modifie).
 1. Mon avis est ajouté à la liste des avis.
 ## Diagramme de séquence
+![Diagramme de séquence sur donner son avis](https://github.com/michel-plasse/SIOMassy2018/blob/master/doc/sequence-donner-avis.png)
 <pre>
 @startuml
 participant Navigateur
