@@ -11,4 +11,5 @@ En tant qu'administration, je peux gérer les candidatures si bien qu'elles sont
 1. Le changement se fait via ajax, ce qui est plus rapide.
 
 ## Séquence
-Servlet -> Modèle: dao = new RechercheCandidature();\ndao.setTri(...);\nList<Candidature> result = dao.getResults();
+
+![](https://raw.githubusercontent.com/michel-plasse/SIOMassy2018/master/doc/sequence-gestion-candidature.png)
