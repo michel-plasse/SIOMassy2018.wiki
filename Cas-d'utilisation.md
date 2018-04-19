@@ -1,8 +1,8 @@
 # Cas d'utilisation de Agriotes
 1. Julie => Créer une évaluation
 1. Julie  => Inscription
-1. Soumana => Historique des échanges avec les contacts
-1. Soumana => Invitation à un évènement (réunion d'information, examen ...)
+1. Soumana => Gestion des échanges avec un contact
+1. Soumana => Connexion
 1. Mohamed => Evaluations du stagiaire et du formateur
 1. Mohamed => Entrer les notes
 1. Yohan => Publication de documents par le formateur
