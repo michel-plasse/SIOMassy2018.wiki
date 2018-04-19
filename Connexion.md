@@ -1,3 +1,7 @@
+Il faut ajouter dans la table personne une colonne est_admin, et une vue utilisateur avec en plus est_formateur, est_stagiaire et est_admin.
+
+Le dao consultera la vue utilisateur.
+
 Diagramme de séquence des connexions
 ```
 @startuml
