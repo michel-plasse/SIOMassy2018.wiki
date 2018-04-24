@@ -16,7 +16,7 @@
 1. Ronan => Donner un avis
 1. Ronan => Lister les avis
 1. Jean-Yves => Trombinoscope
-1. Jean-Yves => ?
+1. Jean-Yves => Créer un projet multi-équipes
 
 
 ![Schéma des cas d'utilisation](https://github.com/michel-plasse/SIOMassy2018/blob/master/doc/cas-utilisation.png)
